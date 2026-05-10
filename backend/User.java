@@ -1,0 +1,1 @@
+public class User {\n    private String username;\n    private String password;\n}\n

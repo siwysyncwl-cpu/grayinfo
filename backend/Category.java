@@ -1,0 +1,1 @@
+public class Category {\n    private String name;\n    private String description;\n}\n

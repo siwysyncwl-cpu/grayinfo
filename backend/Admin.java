@@ -1,0 +1,1 @@
+public class Admin {\n    private String username;\n}\n

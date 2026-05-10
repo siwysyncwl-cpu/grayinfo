@@ -1,0 +1,1 @@
+public class ForumPost {\n    private String title;\n    private String content;\n}\n

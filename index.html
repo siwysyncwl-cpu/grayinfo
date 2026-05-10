@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gray-Info</title>
+    <meta name="description" content="Gray-Info - dark premium portal community." />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Gray-Info</div>
+
+        <nav class="nav">
+            <a href="#categories">Kategorie</a>
+            <a href="#forum">Forum</a>
+            <a href="#updates">Aktualizacje</a>
+            <a href="#admin">Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">Dark Premium UI</span>
+                <h1>Gray-Info Dashboard</h1>
+                <p>
+                    Nowoczesny portal społecznościowy z rejestracją, panelem admina,
+                    forum i systemem kategorii.
+                </p>
+
+                <div class="hero-actions">
+                    <button class="primary-btn">Explore</button>
+                    <button class="secondary-btn">Community</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Rejestracja</h2>
+
+                <input id="username" type="text" placeholder="Nick" />
+                <input id="password" type="password" placeholder="Hasło" />
+
+                <button class="primary-btn" onclick="register()">Utwórz konto</button>
+
+                <div class="admin-info">
+                    <p>Admin login: siwy</p>
+                    <p>Admin password: cwel</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories">
+            <div class="section-header">
+                <h2>Kategorie</h2>
+                <p>Najważniejsze sekcje platformy.</p>
+            </div>
+
+            <div class="grid">
+                <article class="category-box">
+                    <h3>PP</h3>
+                    <p>Kategoria marketplace.</p>
+                    <button>Open</button>
+                </article>
+
+                <article class="category-box">
+                    <h3>CVV</h3>
+                    <p>Placeholder category.</p>
+                    <button>Open</button>
+                </article>
+
+                <article class="category-box">
+                    <h3>Zalando</h3>
+                    <p>Sekcja dyskusji marketplace.</p>
+                    <button>Open</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="forum">
+            <div class="section-header">
+                <h2>Forum</h2>
+                <p>Dyskusje społeczności.</p>
+            </div>
+
+            <div class="forum-post">
+                <h3>Welcome</h3>
+                <p>Witaj na Gray-Info.</p>
+            </div>
+        </section>
+
+        <section id="updates">
+            <div class="section-header">
+                <h2>Aktualizacje</h2>
+                <p>Najnowsze zmiany projektu.</p>
+            </div>
+
+            <div class="update-post">
+                <h3>Gray-Info v1</h3>
+                <p>Dodano system forum i panel admina.</p>
+            </div>
+        </section>
+
+        <section id="admin">
+            <div class="section-header">
+                <h2>Panel Admina</h2>
+                <p>Zarządzanie kategoriami i aktualizacjami.</p>
+            </div>
+
+            <div class="admin-panel">
+                <div class="card">
+                    <h3>Dodaj kategorię</h3>
+
+                    <input type="text" placeholder="Nazwa kategorii" />
+                    <textarea placeholder="Opis kategorii"></textarea>
+
+                    <button class="primary-btn">Dodaj kategorię</button>
+                </div>
+
+                <div class="card">
+                    <h3>Dodaj update</h3>
+
+                    <input type="text" placeholder="Tytuł update" />
+                    <textarea placeholder="Treść update"></textarea>
+
+                    <button class="primary-btn">Opublikuj</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
